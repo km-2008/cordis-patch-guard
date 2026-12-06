@@ -1,0 +1,28 @@
+# 这是 cordis.patch.yml 的结构示意，不是可用配置。
+# 真实文件在 %USERPROFILE%\.dsh\profiles\<profile>\cordis.patch.yml
+# 字段以你本机实际生成的为准，这里只演示"哪些块会被保护"。
+
+# ---- 外壳自己管理的块（脚本不碰，随便被重写） ----
+- id: ui-settings-account
+  # ...
+- id: ui-chat
+  # ...
+- id: ui-settings
+  # ...
+- id: agent-preset-registry
+  # ...
+- id: agent-default-model
+  # ...
+
+# ---- 手写块（脚本负责补回） ----
+# 用 insert: 的形式插入一个 MCP server
+- insert: my-mcp-server
+  # ...
+
+# 用 id: 的形式加一条自定义设置行
+- id: ui-settings-extra
+  # ...
+
+# 自定义 agent preset
+- insert: my-agent-preset
+  # ...

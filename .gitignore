@@ -1,0 +1,15 @@
+# 快照是本机配置的完整拷贝，含模型名、路径等设置值 —— 不入库，自己生成
+cordis.patch.yml.known-good
+
+# 运行产物
+guard.log
+*.bak-guard-*
+*.bak-restore-*
+cordis.patch.yml.tmp-guard
+watch-cordis-patch.stop
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
